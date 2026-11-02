@@ -1,0 +1,374 @@
+{
+  "meta": {
+    "count": 10,
+    "page": 1,
+    "total": 44611
+  },
+  "results": [
+    {
+      "id": "python-engineer-ml-ops-data-pipelines-remote-alten-spain-uggqlk24",
+      "title": "Python Engineer - ML Ops & Data Pipelines (Remote)",
+      "company": "ALTEN Spain",
+      "company_slug": "alten-spain",
+      "location": "Spain",
+      "date": "2026-10-26",
+      "url": "https://es.whatjobs.com/pub_api__cpl__363845165__7107?utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
+      "work_mode": null,
+      "regions": [
+        "eu"
+      ],
+      "countries": [
+        "es"
+      ],
+      "skills": [
+        "api",
+        "cloud",
+        "data-pipelines",
+        "machine-learning",
+        "python"
+      ],
+      "description": "ALTEN Spain is seeking a Python Engineer who can work remotely from Spain and contribute across backend, data pipelines, and light frontend. You will take ML prototypes through early productionization, build supporting tooling, and help scale experiments within a collaborative team.\n\nThe role emphasizes practical engineering, API integration, and maintaining robust infrastructure. Ideal candidates have experience with cloud platforms, data pipelines, and working with ambiguous research-grade"
+    },
+    {
+      "id": "python-developer-for-ai-analytics-present-connection-4rw2deko",
+      "title": "Python developer for AI analytics",
+      "company": "Present Connection",
+      "company_slug": "present-connection",
+      "location": "Barcelona, Spain",
+      "date": "2026-10-26",
+      "url": "https://es.whatjobs.com/pub_api__cpl__363835505__7107?geoID=5046&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
+      "work_mode": "hybrid",
+      "regions": [
+        "eu"
+      ],
+      "countries": [
+        "es"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "analytics",
+        "api",
+        "aws",
+        "business-intelligence",
+        "ci-cd",
+        "clickhouse",
+        "cloud",
+        "data-modeling",
+        "data-pipelines",
+        "data-science",
+        "devops",
+        "docker",
+        "erp",
+        "iceberg",
+        "kubernetes",
+        "lakehouse",
+        "llm",
+        "mcp",
+        "openshift",
+        "parquet",
+        "python",
+        "sql"
+      ],
+      "description": "### ╨₧╨┐╨╕╤ü╨░╨╜╨╕╨╡\n\nPresent Connection is an international technology partner with offices in Lithuania, the Netherlands, and Spain. For more than 14 years, we have worked with companies across Europe, combining software engineering expertise with a strong understanding of business and technology. We are looking for a Python Developer to join an R&D team at the third-largest ERP provider for small and mid-sized manufacturing companies in the DACH region. The team is building an AI-based business intelligence and analytics platform, together with the data foundation underneath it.\n\n### ╨ù╨░╨┤╨░╤ç╨╕\n\nYou will build the backend services, data pipelines and tooling behind this, and help connect the data to the AI agents and MCP servers that use it.\n\n### ╨ó╤Ç╨╡╨▒╨╛╨▓╨░╨╜╨╕╤Å\n\nThe ability to turn ideas into reliable backend solutions using AI coding agents: define implementation plans, guide execution, and critically review, test and improve the results, with enough Python proficiency to understand and take ownership of the code Initiative, creativity and ownership: you contribute your own ideas, challenge assumptions constructively and drive solutions from initial concept through implementation and validation Solid Python skills and experience with APIs, web services and backend development Good SQL and data modelling skills, and an understanding of what the data means and how it will be used Hands-on experience building with LLMs or AI agents Clear, proactive communication in English ╨æ╤â╨┤╨╡╤é ╨┐╨╗╤Ä╤ü╨╛╨╝: A data science or analytics background; DevOps and cloud experience (Docker, CI/CD, AWS, Kubernetes/OpenShift) and taking prototypes to reliable production; Experience with lakehouse or data-catalog technologies such as Apache Iceberg, Parquet, ClickHouse or OpenMetadata; Experience building MCP servers, agent tools, retrieval or structured-output features; ERP or manufacturing domain knowledge, or experience with BI or analytics products\n\n### ╨ú╤ü╨╗╨╛╨▓╨╕╤Å\n\nOur You Decide work model gives you the freedom to choose where and when you work, with hybrid work and flexible hours. A yearly training budget, access to the world's largest education platform, internal training and workshops, mentoring, guest speakers, and knowledge-sharing events. We've built an internal system that makes growth visible and transparent. Your skills, progress, and development are evaluated regularly, fairly and clearly, so you and your manager have the same view of where you are and where you can grow next. The most flexible health insurance with compensation for sports, recreation, and other activities, together with regular sports challenges. Team-building activities, company events, parties, meetups, guest speakers, and other opportunities to connect with colleagues across the company in different countries. Referral program and gifts for birthdays, weddings, and the arrival of a new family member. Great location, free parking, pet-friendly office, Friday lunches, healthy snacks, and regular celebrations. Join our running, walking, cycling, or table tennis challenges, or simply find your people beyond your everyday work. The gross salary in this position is 2900-4200 EUR/month. Keep in mind that we are open to discussing a different salary based on your skills and competencies."
+    },
+    {
+      "id": "python-genai-developer-falcon-smart-it-falconsmartit-ucufe6ov",
+      "title": "Python GenAI Developer",
+      "company": "Falcon Smart IT (FalconSmartIT)",
+      "company_slug": "falcon-smart-it-falconsmartit",
+      "location": "Tampa, United States",
+      "date": "2026-10-26",
+      "url": "https://www.whatjobs.com/pub_api__cpl__3206694998__7065?geoID=3749&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
+      "work_mode": null,
+      "regions": [
+        "north_america"
+      ],
+      "countries": [
+        "us"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "analytics",
+        "api",
+        "aws",
+        "cloud",
+        "cohere",
+        "data-analytics",
+        "data-engineering",
+        "databricks",
+        "django",
+        "faiss",
+        "fastapi",
+        "flask",
+        "gcp",
+        "generative-ai",
+        "java",
+        "langchain",
+        "llm",
+        "machine-learning",
+        "openai",
+        "pinecone",
+        "prompt-engineering",
+        "python",
+        "vector-databases"
+      ],
+      "description": "Job Title: **Python GenAI Developer**\n\nLocation: **Tampa, FL/Irving, TX**\n\nJob Type: **FTE**\n\n**Job Description :**\n\nWe are seeking a highly skilled and experienced Lead Software Engineer to join our team. In this role, you will lead the design and development of scalable, API-driven solutions leveraging modern technology stacks and Generative AI capabilities. You will collaborate closely with cross-functional teams to deliver innovative solutions that meet client requirements, timelines, and budgets.\n\n**Key Responsibilities:**\n\n- Design and implement scalable software solutions using modern technology stacks. In-depth knowledge and hands-on experience with Python frameworks like Django, Flask, FastAPI, or others depending on the specialization.\n- Develop and integrate APIs for Gen AI orchestration and data analytics workflows.\n- Integrate popular Large Language Models (LLMs) such as OpenAI GPT, PaLM 2, Dolly, Claude 2, Cohere, etc., via API endpoints.\n- Apply prompt engineering techniques and implement LLM agents (e.g., LangChain).\n- Work with vector databases like Pinecone, Chroma, or FAISS for advanced AI solutions.\n- Conduct rapid experiments to evaluate new LLM versions and features.\n- Collaborate with Gen AI leads and other team members to deliver high-quality solutions.\n- Perform basic data engineering tasks to load structured and unstructured data from source systems to target data stores.\n- Debug and troubleshoot software or design issues effectively.\n\n**Required Qualifications:**\n\n- **Minimum 7+ years of experience in software engineering or data analytics roles.**\n- Strong programming skills in Python (mandatory)or Java\n- Proven experience in building API-based scalable solutions.\n- Hands-on experience with LLM integration and prompt engineering.\n- Familiarity with modern AI frameworks and orchestration tools.\n\n**Preferred Skills:**\n\n- Exposure to Gen AI platforms and advanced AI model experimentation.\n- Strong understanding of data engineering principles.\n- Excellent communication and project management skills.\n\n**Certifications:**\n\n**1) Databricks Certified Generative AI Engineer Associate**\n\n**2) Google Cloud Professional Machine Learning Engineer**\n\n**3) NVIDIA Certified Professional ΓÇô Agentic AI (NCP-AAI)**\n\n**4) AWS Certified AI Practitioner**"
+    },
+    {
+      "id": "python-developer-plano-tx-or-charlotte-nc-or-jersey-city-hybrid-w2-only-matlen-silver-4m57ahq2",
+      "title": "Python Developer | Plano, TX or Charlotte, NC or Jersey City - hybrid | W2 ONLY",
+      "company": "Matlen Silver",
+      "company_slug": "matlen-silver",
+      "location": "Jersey City, United States",
+      "date": "2026-10-26",
+      "url": "https://www.whatjobs.com/pub_api__cpl__3208244338__7065?geoID=15788&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
+      "work_mode": null,
+      "regions": [
+        "north_america"
+      ],
+      "countries": [
+        "us"
+      ],
+      "skills": [
+        "oop",
+        "python",
+        "react"
+      ],
+      "description": "**Job Title: Python Developer**\n\n**The following information provides an overview of the skills, qualities, and qualifications needed for this role.**\n\n**Duration: 12-18 months**\n\n**Location: Charlotte, NC or Plano, TX or Jersey City**\n\n**Required Pay Scale: $60-$65/hr - W2 ONLY, NO C2C**\n\n**\\*\\*\\*Due to client requirements this role is only open to USC or GC candidates\\*\\*\\***\n\n**Job Summary:**\n\n**Project Details:**\n\n- Senior Python Dev with React and Quartz to work on surveillance system (object oriented)\n\n**Must Haves**\n\n- 7+ years Python developer\n- OOP Python\n- Quartz (or similar skill)\n- React on front end\n- Trading knowledge\n\n**About Matlen Silver**\n\n**Experience Matters. Let your experience be driven by our experience. For more than 40 years, Matlen Silver has delivered solutions for complex talent and technology needs to Fortune 500 companies and industry leaders. Led by hard work, honesty, and a trusted team of experts, we can say that Matlen Silver technology has created a solutions experience and legacy of success that is the difference in the way the world works.**\n\n**Matlen Silver is an Equal Opportunity Employer and considers all applicants for all positions without regard to race, color, religion, gender, national origin, age, sexual orientation, veteran status, the presence of a non-job-related medical condition or disability, or any other legally protected status. xxzpjkt**\n\n**If you are a person with a disability needing assistance with the application or at any point in the hiring process, please contact us at email and/or phone at: // 9**\n\n**At The Matlen Silver Group, Inc., W2 employees are eligible for the following benefits:**\n\n- **Health, vision, and dental insurance (single and family coverage)**\n- **401(k) plan (employee contributions only)**\n\nRemote working/work at home options are available for this role."
+    },
+    {
+      "id": "python-developer-ojus-llc-zouhbwhx",
+      "title": "Python Developer",
+      "company": "OJUS LLC",
+      "company_slug": "ojus",
+      "location": "Berkeley Heights, United States",
+      "date": "2026-10-26",
+      "url": "https://www.whatjobs.com/pub_api__cpl__3208247601__7065?geoID=15980&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
+      "work_mode": null,
+      "regions": [
+        "north_america"
+      ],
+      "countries": [
+        "us"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "api",
+        "aws",
+        "azure",
+        "cloud",
+        "containerization",
+        "crewai",
+        "data-pipelines",
+        "django",
+        "docker",
+        "fastapi",
+        "flask",
+        "gcp",
+        "generative-ai",
+        "git",
+        "langchain",
+        "langgraph",
+        "llm",
+        "microservices",
+        "mlops",
+        "nlp",
+        "prompt-engineering",
+        "python",
+        "rag",
+        "rest",
+        "vector-databases",
+        "version-control"
+      ],
+      "description": "Job Title: AI Developer with Python\n\nLocation: Berkeley Height, NJ\n\n(In-Person Interview is mandatory)\n\nIs this the role you are looking for If so read on for more details, and make sure to apply today.\n\nA Python AI Developer job description requires strong programming skills, Generative AI expertise, and backend API development. Key requirements typically include Python proficiency, LLM frameworks, and cloud deployment.\n\nKey Responsibilities\n\n- Design and build AI-driven applications, data pipelines, and microservices using Python.\n- Implement Retrieval-Augmented Generation (RAG) and orchestrate AI agents using tools like LangChain, LangGraph, or CrewAI.\n- Integrate Large Language Models (LLMs) with enterprise vector databases and external REST APIs.\n- Optimize backend performance and deploy production-ready code via Docker and cloud platforms (AWS, Azure, GCP).\n\nRequired Skills\n\n- 7+ years of total software experience with deep proficiency in Python.\n- Hands-on experience with GenAI, NLP, prompt engineering, and vector stores. xavwley\n- Knowledge of web frameworks such as FastAPI, Flask, or Django.\n- Familiarity with MLOps practices, Git version control, and containerization"
+    },
+    {
+      "id": "python-developer-aneka-talent-solutions-qe3umwf7",
+      "title": "Python Developer",
+      "company": "Aneka Talent Solutions",
+      "company_slug": "aneka-talent-solutions",
+      "location": "Jersey City, United States",
+      "date": "2026-10-26",
+      "url": "https://www.whatjobs.com/pub_api__cpl__3203964842__7065?geoID=15788&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
+      "work_mode": "hybrid",
+      "regions": [
+        "north_america"
+      ],
+      "countries": [
+        "us"
+      ],
+      "skills": [
+        "airflow",
+        "api",
+        "automation",
+        "bash",
+        "bitbucket",
+        "ci-cd",
+        "data-governance",
+        "data-lineage",
+        "data-quality",
+        "dbt",
+        "etl",
+        "git",
+        "jenkins",
+        "linux",
+        "oracle",
+        "perl",
+        "plsql",
+        "python",
+        "rest",
+        "sftp",
+        "sql"
+      ],
+      "description": "Update: **Hands on DBT & Oracle database to be mandatory for this role**\n\n**NO OPT**\n\nTitle: Python Developer\n\nEmployment Type: Contract\n\nCity: Jersey City\n\nState: NJ\n\nDescription:\n\n**Location: NJ**\n\n**Hybrid: Yes 3 days onsite**\n\n**Interview Process: 1 video (screening) / 2nd round 2 hour onsite**\n\n**Start Date: ASAP**\n\n**Must Haves:**\n\n- **Oracle database experience**\n- **Finance experience is nice to have**\n- **ETL background/Python Shell Script**\n- **Linux both advanced & fundamental**\n- **Airflow**\n\n**Python Developer**\n\nWeΓÇÖre seeking an experienced Python Developer to lead the automation and orchestration of complex data workflows. The ideal candidate will have hands-on experience designing robust, fault-tolerant, and auditable pipelines across on-prem Oracle systems, integrating with job schedulers like RunMyJobs, and modernizing legacy processes using Apache Airflow.\n\nYou will play a critical role in replacing legacy Perl/PLSQL scheduling logic with modern, Python-based DAG orchestration while ensuring traceability, data quality, and recoverability.\n\n**Key Responsibilities:**\n\nΓÇó Develop, deploy, and maintain Python-based automation scripts to orchestrate jobs across Oracle 19c on-prem systems.\n\nΓÇó Design and implement Airflow DAGs to manage complex interdependent ETL workflows.\n\nΓÇó Migrate existing job logic from Perl, RunMyJob, and PL/SQL-based scheduling into modular, observable Airflow DAGs.\n\nΓÇó Build custom Airflow operators/sensors for integration with Oracle, REST APIs, file drops (SFTP/FTP), and external triggers.\n\nΓÇó Implement robust error handling, alerting and retry mechanisms across job pipelines.\n\nΓÇó Collaborate with DBAs and application teams to understand job dependencies, critical paths, and data lineage.\n\nΓÇó Establish job execution logs, audit trails, and SLA monitoring dashboards.\n\nΓÇó Participate in code reviews, documentation, and onboarding new jobs into the orchestrator.\n\n**Required Skills and Experience:**\n\nΓÇó 5+ years of Python development experience, with strong understanding of system/process automation.\n\nΓÇó 2+ years of Apache Airflow building production DAGs.\n\nΓÇó Solid understanding of Oracle 19c database, SQL tuning, and PL/SQL concepts.\n\nΓÇó Experience orchestrating jobs that move large volumes of data across enterprise systems.\n\nΓÇó Familiarity with job schedulers (RunMyJob, Autosys, etc.) and how to replace/abstract them using orchestration tools.\n\nΓÇó Strong debugging skills across logs, databases, and filesystem for failed jobs or partial runs.\n\nΓÇó Experience building REST API integrations, SFTP/file movement logic, and parameter-driven automation.\n\n**Bonus / Preferred Experience:**\n\nΓÇó Prior experience modernizing legacy data workflows from Perl or PL/SQL stored procs.\n\nΓÇó Hands-on knowledge of Git/Bitbucket, Jenkins, CI/CD pipelines for code-controlled job rollouts.\n\nΓÇó Familiarity with financial data models (e.g., holdings, transactions, NAVs, tax lots).\n\nΓÇó Basic understanding of data governance, audit, and operational risk in financial systems."
+    },
+    {
+      "id": "python-developer-itmc-systems-inc-jjmdvfya",
+      "title": "Python Developer",
+      "company": "ITMC Systems, Inc",
+      "company_slug": "itmc-systems",
+      "location": "Newark, United States",
+      "date": "2026-10-26",
+      "url": "https://www.whatjobs.com/pub_api__cpl__3206694338__7065?geoID=15789&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
+      "work_mode": null,
+      "regions": [
+        "north_america"
+      ],
+      "countries": [
+        "us"
+      ],
+      "skills": [
+        "ai",
+        "api",
+        "aws",
+        "azure",
+        "ci-cd",
+        "cloud",
+        "django",
+        "docker",
+        "fastapi",
+        "flask",
+        "git",
+        "github",
+        "github-copilot",
+        "kafka",
+        "kubernetes",
+        "microservices",
+        "nosql",
+        "pandas",
+        "pytest",
+        "python",
+        "rdbms",
+        "rest",
+        "sql",
+        "unit-testing"
+      ],
+      "description": "**About the Role**\n\nRole: Python developer\n\nLocation: Newark, NJ\n\n**Required Skills**\n\n- Strong hands-on Python development experience.\n- Experience with FastAPI, Flask, Django, or similar frameworks.\n- REST APIs and microservices architecture.\n- SQL and relational databases.\n- Unit testing using pytest or equivalent frameworks.\n- Git-based source control.\n- CI/CD and automated deployment practices.\n- Docker and containerized application development.\n- Experience debugging and supporting enterprise applications.\n\n**Preferred Skills**\n\n- AWS, Azure, or another major cloud platform\n- Kafka or other event/messaging technologies\n- Kubernetes\n- NoSQL databases\n- Data processing using Pandas or similar Python libraries\n- GitHub Copilot or other AI-assisted development tools\n- Experience with large-scale enterprise applications\n- Experience modernizing legacy applications or decomposing monolithic applications into services."
+    },
+    {
+      "id": "python-developer-ojus-llc-qylzbhwt",
+      "title": "Python Developer",
+      "company": "OJUS LLC",
+      "company_slug": "ojus",
+      "location": "Berkeley Heights, United States",
+      "date": "2026-10-26",
+      "url": "https://www.whatjobs.com/pub_api__cpl__3206695430__7065?geoID=15980&utm_campaign=publisher&utm_medium=api&utm_source=freehire.me",
+      "work_mode": null,
+      "regions": [
+        "north_america"
+      ],
+      "countries": [
+        "us"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "api",
+        "aws",
+        "azure",
+        "cloud",
+        "containerization",
+        "crewai",
+        "data-pipelines",
+        "django",
+        "docker",
+        "fastapi",
+        "flask",
+        "gcp",
+        "generative-ai",
+        "git",
+        "langchain",
+        "langgraph",
+        "llm",
+        "microservices",
+        "mlops",
+        "nlp",
+        "prompt-engineering",
+        "python",
+        "rag",
+        "rest",
+        "vector-databases",
+        "version-control"
+      ],
+      "description": "Job Title: AI Developer with Python\n\nLocation: Berkeley Height, NJ\n\n(In-Person Interview is mandatory)\n\nA Python AI Developer job description requires strong programming skills, Generative AI expertise, and backend API development. Key requirements typically include Python proficiency, LLM frameworks, and cloud deployment.\n\nKey Responsibilities\n\n- Design and build AI-driven applications, data pipelines, and microservices using Python.\n- Implement Retrieval-Augmented Generation (RAG) and orchestrate AI agents using tools like LangChain, LangGraph, or CrewAI.\n- Integrate Large Language Models (LLMs) with enterprise vector databases and external REST APIs.\n- Optimize backend performance and deploy production-ready code via Docker and cloud platforms (AWS, Azure, GCP).\n\nRequired Skills\n\n- 7+ years of total software experience with deep proficiency in Python.\n- Hands-on experience with GenAI, NLP, prompt engineering, and vector stores.\n- Knowledge of web frameworks such as FastAPI, Flask, or Django.\n- Familiarity with MLOps practices, Git version control, and containerization"
+    },
+    {
+      "id": "python-backend-and-ai-intern-deckoviz-space-labs-z4k5qrcr",
+      "title": "Python Backend and AI Intern",
+      "company": "Deckoviz Space Labs",
+      "company_slug": "deckoviz-space-labs",
+      "location": "India",
+      "date": "2026-10-26",
+      "url": "https://www.linkedin.com/jobs/view/4481098827/?utm_source=freehire.me",
+      "work_mode": null,
+      "regions": [
+        "apac"
+      ],
+      "countries": [
+        "in"
+      ],
+      "skills": [],
+      "description": "≡ƒÆ░ Salary: Not specified  \n≡ƒôì Location: India  \n≡ƒÆ╝ Mode: Onsite  \n≡ƒÄô Level: Fresher / Entry level\n\n≡ƒöù Apply Here\n\n#FresherJobs #OffCampus2026 #Hiring"
+    },
+    {
+      "id": "python-transact-sql-software-engineer-c3bd690b-31cd-46ab-9397-7b030c2295a5-19000101-000001-t32qe4wf",
+      "title": "Python/Transact SQL Software Engineer",
+      "company": "c3bd690b-31cd-46ab-9397-7b030c2295a5:19000101_000001",
+      "company_slug": "c3bd690b-31cd-46ab-9397-7b030c2295a5-19000101-000001",
+      "location": "Phoenix, AZ, US",
+      "date": "2026-10-26",
+      "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?ccId=19000101_000001&cid=c3bd690b-31cd-46ab-9397-7b030c2295a5&jobId=9201513021336_1&lang=en_US&utm_source=freehire.me",
+      "work_mode": null,
+      "regions": [
+        "north_america"
+      ],
+      "countries": [
+        "us"
+      ],
+      "skills": [
+        "agentic-ai",
+        "ai",
+        "automation",
+        "data-modeling",
+        "etl",
+        "git",
+        "github",
+        "java",
+        "mariadb",
+        "mysql",
+        "oracle",
+        "python",
+        "rdbms",
+        "react",
+        "saas",
+        "sql",
+        "sql-server",
+        "tableau"
+      ],
+      "description": "**SUMMARY**\n\nIntellimed is a Healthcare company providing access to a broad spectrum of healthcare claim and discharge encounter data. This data includes office visits, outpatient surgeries, and hospital inpatient data at a detailed claim level. We process over 800 million claims quarterly. The applications we provide are web-based and include our own developed ad-hoc data mart, dashboard visualizations, Tableau workbooks, and more. Our customers include Hospital Systems, Medical device manufacturers, Physician groups, insurers, etc.\n\nThis role will be instrumental in the continuous development and improvement of our internal data processing and customer-facing applications, and will have creative control over methodology, business logic layer, Agentic AI development for automating data processing, and will be involved in the entire end-to-end process of the SAAS hosted applications.\n\n**What we are looking for:**\n\n- Expertise with Python and Pycharm. (Required)\n- Expertise with GitHub for source control. (Required)\n- Extensive experience with ANSI SQL stored procedures in MariaDB, MySQL, or Oracle (Required)\n- Must have permanent residency status in the USA.\n- Experience with Java Script (Is a plus)\n- Experience with REACT. (Is a plus)\n- Experience with Healthcare data. (Is a plus)\n- Minimum 2 years experience as Python and Transact SQL programming (Required)\n\n***Key responsibilities include:***\n\n- Developing, testing, and maintaining applications using Python.\n- Designing, optimizing, and maintaining complex T-SQL queries, stored procedures, and functions.\n- Collaborating with cross-functional teams (e.g., data scientists, analysts, front-end developers) to define requirements and deliver solutions.\n- Performing data extraction, transformation, and loading (ETL) processes.\n- Troubleshooting application and database performance issues and ensuring data integrity and security.\n- Developing scripts for task automation and system integration.\n- Creating and maintaining technical documentation and specifications.\n\n**Required Skills & Qualifications**\n\nA strong candidate for a Python and T-SQL role will possess a blend of programming and database expertise:\n\n- Proficiency in Python: Strong command of Python programming for backend development, data processing, and automation.\n- Strong SQL/T-SQL Expertise: Experience with writing and optimizing complex queries, joins, CTEs, views, and stored procedures.\n- Database Knowledge: In-depth knowledge of relational databases (e.g., Microsoft SQL Server) and data modeling principles.\n- Problem-Solving Abilities: Strong analytical and problem-solving skills to diagnose and resolve software and data issues.\n- Relevant Tools: ETL Tools (Navicat), Git, PyCharm or similar IDE. AI tools Claude, etc.\n\n**What we offer:**\n\n- Full-time remote work with flexible work schedules.\n- Competitive starting salary commensurate with experience.\n- Potential bonus pay based on company performance.\n- Healthcare is a vast, fast-growing industry. We work with data for all aspects of the medical life cycle\n- Comprehensive Benefits Package which includes:\n  \n  - Quality health insurance plans\n  - Traditional 401K plan + match\n  - Vision, dental, disability, and life insurance\n  - Flexible Spending Accounts and Health Savings Accounts\n  - Generous PTO"
+    }
+  ]
+}
