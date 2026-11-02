@@ -119,3 +119,10 @@ company_research/*.json
 
 # Brainstorm mockups (superpowers visual companion) - never ship
 .superpowers/
+
+# Generated Matching Results
+gemini_matching/hasil_gemini_cda_vscode.csv
+hybrid_matching/hasil_hybrid_cda_*.csv
+
+# Duplicate dataset
+hybrid_matching/DatasetAI_CareerAssistant_CDA.xlsx
